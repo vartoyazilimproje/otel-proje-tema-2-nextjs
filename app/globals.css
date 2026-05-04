@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  background: #f9f9f9;
+}
+
+body {
+  margin: 0;
+  background: #f9f9f9;
+  color: #1a1c1c;
+  font-family: Inter, "Segoe UI", sans-serif;
+  letter-spacing: 0;
+}
+
+::selection {
+  background: #c5a059;
+  color: white;
+}
+
+.font-heading {
+  font-family: Manrope, Inter, "Segoe UI", sans-serif;
+}
+
+.label-caps {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.ambient-card {
+  border: 1px solid #e8e8e8;
+  border-radius: 0.75rem;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+}
+
+.form-field {
+  width: 100%;
+  border-radius: 0.5rem;
+  border: 1px solid #e2e2e2;
+  background: #f3f3f3;
+  padding: 0.75rem 1rem;
+  color: #1a1c1c;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.6;
+}
+
+.form-field:focus {
+  border-color: #c5a059;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(197, 160, 89, 0.18);
+  outline: none;
+}
